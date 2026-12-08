@@ -38,7 +38,7 @@ export async function POST(req: Request) {
       {
         method: "POST",
         headers: { "Content-Type": "application/json", Authorization: `Bearer ${token}` },
-        body: JSON.stringify({ Property_urls: [{ url }], detailMode: true, desiredResults: 1 }),
+        body: JSON.stringify({ Property_urls: [{ url }], detailMode: true, desiredResults: 10 }),
         signal: AbortSignal.timeout(58000),
       },
     );
